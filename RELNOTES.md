@@ -1,9 +1,11 @@
 Release Notes
 =============
 
-* 2.6.0
-
-  * upgrade dependencie `riak_pb` in order to support OTP 29
+* `leapsight-3.1.0`
+  * Builds on OTP 27, 28 and 29: the type `maybe/1` of `riakc_datatype` is
+    quoted, since `maybe` is a reserved word from OTP 27.
+  * Depends on `riak_pb` `leapsight-3.1.0` (Leapsight/riak_pb), which builds
+    on OTP 29.
 
 * [`2.5.5`](https://github.com/basho/riak-erlang-client/issues?q=milestone%3Ariak-erlang-client-2.5.5)
   * [Add `node_confirms` option to PUT request](https://github.com/basho/riak-erlang-client/pull/371)

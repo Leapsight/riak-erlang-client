@@ -1,4 +1,4 @@
 [{<<"riak_pb">>,
-  {git,"https://github.com/Leapsight/riak_pb",
+  {git,"https://github.com/Leapsight/riak_pb.git",
        {ref,"7e0d92e285ee3444efaef8e9d3d6458dce2db6c2"}},
   0}].

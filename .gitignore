@@ -17,4 +17,3 @@ _build/
 # rebar.lock
 .DS_Store
 rebar3
-.github
